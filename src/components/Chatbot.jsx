@@ -43,7 +43,7 @@ const KNOWLEDGE = {
       { name: "MySQL", level: 85 },
       { name: "SQLite", level: 70 },
     ],
-    tools: ["Git", "GitHub", "VS Code", "Postman", "Figma (basic)"],
+    tools: ["Git", "GitHub", "VS Code", "Postman"],
   },
 
   projects: [
